@@ -7,7 +7,7 @@ A set of Matplotlib visualizations exploring a small laptop dataset (brand, RAM,
 1. **Bar chart** (`exercise_3_1.png`) — average price per brand
 2. **Scatter plot with annotation** (`exercise_3_2.png`) — RAM vs price, with an arrow pointing out the highest-rated laptop
 3. **Scatter plot with legend** (`exercise_3_4.png`) — RAM vs price, split by brand so each one shows as its own color
-4. **Line chart** (`exercise_4_5.png`) — laptop ratings sorted from lowest to highest, showing the overall spread
+4. **Line chart** (`exercise_3_5.png`) — laptop ratings sorted from lowest to highest, showing the overall spread
 
 ## What I learned
 
